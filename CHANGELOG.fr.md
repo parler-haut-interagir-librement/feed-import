@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c0c5b45e60acf463ab7200cade21cf07b0713e7df18aaae65eee1dd9591c55d7 -->
+<!-- phil-dev source-sha256=5a86fd3e5a0a7ffb09f9e052d68deea63b011b054a1b6ce5bddfc7eb5bf91c9a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/feed-import` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-22
+
+### Corrigé
+
+- L'intervalle d'une source et le délai que demande son serveur durent le temps prévu autour d'un changement d'heure,
+  quand l'horloge est dans un fuseau qui en a un : l'écart était d'une heure.
 
 ## 0.1.0-alpha - 2026-12-18
 
@@ -57,4 +64,3 @@ Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://k
   sert d'une adresse à la suivante, une base plus longue qu'une adresse ne peut l'être (`Url::MAX_LENGTH`) n'est pas
   une base, le lecteur Atom vérifie la relation d'un lien avant de le résoudre, et il s'arrête à `MAX_LIST` liens d'une
   relation et à `MAX_LIST` pièces jointes. `Feed::$hubs` contient désormais au plus `MAX_LIST` concentrateurs.
-

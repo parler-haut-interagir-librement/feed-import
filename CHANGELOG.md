@@ -6,6 +6,13 @@ All notable changes to `phil/feed-import` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-22
+
+### Fixed
+
+- The interval of a source and the delay its server asks for last the time set around a change of time, when the clock
+  runs in a timezone that has one: it was an hour off.
+
 ## 0.1.0-alpha - 2026-12-18
 
 ### Added
@@ -54,4 +61,3 @@ Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) princi
   from one address to the next, a base longer than an address may be (`Url::MAX_LENGTH`) is no base, the Atom reader
   checks a link's relation before resolving it, and it stops at `MAX_LIST` links of a relation and `MAX_LIST`
   enclosures. `Feed::$hubs` now holds at most `MAX_LIST` hubs.
-
