@@ -6,6 +6,20 @@ All notable changes to `phil/feed-import` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- Requires `phil/markup` 0.6.0-alpha, its latest security release; earlier versions are no longer accepted.
+- The entities of a feed written in UTF-16 or UTF-32 are refused too: they escaped the check, which looks for
+  `<!ENTITY` in the bytes, and an entity of 100 KB named 5,000 times gave 500 MB of text. A feed in UTF-16 without an
+  internal document type is still read.
+
 ## 0.1.1-alpha - 2026-12-22
 
 ### Fixed
